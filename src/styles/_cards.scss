@@ -1,0 +1,22 @@
+.card,
+.employee-card,
+.department-card,
+.location-card,
+.detail-card,
+.form-card {
+  background: white;
+  padding: 1.5rem;
+  margin: 1rem auto;
+  max-width: 600px;
+  border-radius: $border-radius;
+  box-shadow: $shadow;
+
+  h2 {
+    margin-top: 0;
+    color: $primary-color;
+  }
+
+  p {
+    margin: 0.5rem 0;
+  }
+}
